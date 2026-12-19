@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: example
+  labels: { app: example, owner: platform, cost-centre: platform }
+spec:
+  replicas: 3
+  selector: { matchLabels: { app: example } }
+  template:
+    metadata:
+      labels: { app: example }
+    spec:
+      serviceAccountName: example # workload identity, least privilege
+      securityContext: { runAsNonRoot: true, seccompProfile: { type: RuntimeDefault } }
+      containers:
+        - name: app
+          image: registry.example.com/app@sha256:REPLACE_WITH_DIGEST
+          ports: [{ containerPort: 8080 }]
+          resources:
+            requests: { cpu: "250m", memory: "256Mi" }
+            limits: { cpu: "1", memory: "512Mi" }
+          readinessProbe: { httpGet: { path: /readyz, port: 8080 } }
+          livenessProbe: { httpGet: { path: /healthz, port: 8080 } }
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: ["ALL"] }
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata: { name: example }
+spec:
+  minAvailable: 2
+  selector: { matchLabels: { app: example } }

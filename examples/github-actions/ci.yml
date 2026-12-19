@@ -1,0 +1,22 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  id-token: write # OIDC to cloud; no long-lived keys
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4 # pin by SHA in production
+      - name: Build image once
+        run: docker build -t app:${{ github.sha }} .
+      - name: Scan image
+        run: echo "run trivy/grype here; fail on critical exploitable CVEs"
+      - name: Generate SBOM
+        run: echo "run syft here; upload SBOM with the artifact"
+      - name: Push and sign by digest
+        if: github.ref == 'refs/heads/main'
+        run: echo "push, capture digest, cosign sign the digest, promote digest through environments"
