@@ -4,7 +4,8 @@ Agent skills for platform engineering and DevOps, distilled from published
 research and real company practice: DORA / Accelerate, the CNCF platform
 engineering work, Google SRE, Team Topologies, and individually cited
 engineering sources from companies such as Google, Amazon, Netflix, Spotify,
-Microsoft, Meta, Flipkart and Razorpay.
+Microsoft, Meta, Flipkart, Razorpay and 40+ more (53 named companies in
+research/companies.md).
 
 Drop these into Claude Code, Codex, Copilot, Gemini CLI or any agent that
 loads `SKILL.md` files, and the agent works like a platform engineer:
@@ -98,6 +99,8 @@ reusable discipline.
   developer platform (catalog, scaffolding, self-service, guardrails).
 - **aws-platform**: AWS landing zone, accounts, IAM Identity Center, EKS,
   networking and cost guardrails, AWS-first examples for the other skills.
+- **platform-metrics-dora**: DORA metrics, SPACE, golden-path adoption and
+  platform value, measured without gaming.
 
 ### DevOps
 
@@ -117,6 +120,24 @@ reusable discipline.
   scanning, policy guardrails.
 - **cloud-cost-finops**: tagging, budgets, rightsizing, unit cost, commitment
   discounts without waste.
+- **gitops-argocd**: Argo CD/Flux, app-of-apps, drift, promotion and
+  rollback by revert.
+- **secrets-identity**: OIDC federation, short-lived credentials, secrets
+  managers, rotation, removing long-lived keys.
+- **backup-disaster-recovery**: RTO/RPO, tested restores, immutable
+  backups, DR tiers and game days.
+- **database-reliability**: pooling, expand-contract migrations, replication
+  lag, query performance, rehearsed failover.
+- **networking-dns**: VPC design, private endpoints, TLS, DNS TTL
+  discipline, layer-by-layer connectivity debugging.
+- **release-feature-flags**: deploy vs release, percentage rollouts, kill
+  switches, flag lifecycle and debt.
+- **troubleshooting-debugging**: hypothesis-driven production debugging,
+  golden signals, recent-change analysis, mitigate first.
+- **resilience-chaos**: chaos experiments with blast-radius control, abort
+  switches, game days, resilience patterns.
+- **policy-as-code**: OPA/Kyverno/cloud policy guardrails, audit-then-
+  enforce rollout, exceptions with expiry.
 
 ## Research and honesty about coverage
 
@@ -144,10 +165,14 @@ sources are welcome by pull request; cite a primary source.
 ```
 skills/
   platform-engineering/   platform-engineer, golden-paths-idp, aws-platform,
-                          setup-platform-devops-skills
+                          platform-metrics-dora, setup-platform-devops-skills
   devops/                 ci-cd, iac-terraform, kubernetes, observability-sre,
                           incident-response, devsecops-supply-chain,
-                          cloud-cost-finops
+                          cloud-cost-finops, gitops-argocd, secrets-identity,
+                          backup-disaster-recovery, database-reliability,
+                          networking-dns, release-feature-flags,
+                          troubleshooting-debugging, resilience-chaos,
+                          policy-as-code
 docs/                     how the skills fit together, safety model
 research/                 sources.md, companies.md (cited evidence)
 checklists/               new service, production readiness, incident

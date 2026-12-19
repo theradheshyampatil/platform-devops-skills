@@ -39,7 +39,30 @@ file is the named-company layer, grown by pull request with primary sources.
 | Target | Internal platform and open-source based delivery (Unimatrix) | https://tech.target.com/ |
 | Walmart Global Tech | Platform engineering for retail peak events | https://medium.com/walmartglobaltech |
 
-Coverage honesty: 31 named companies above plus Tier 1 aggregate research
+| Groww | Lean DevOps team on managed Google Cloud/GKE with autoscaling and preemptible VMs to handle market-hour spikes at low cost | https://cloud.google.com/customers/groww |
+| Meesho | Config-driven real-time DAG executor, versioned feature-group schemas with safe partial rollouts, HA Redis interaction store for real-time ML platform | https://www.meesho.io/blog/building-meeshos-ml-platform-from-chaos-to-cutting-edge-part-1 |
+| Dream11 | Predictive scaling: in-house Scaler using XGBoost concurrency prediction to pre-provision for match traffic spikes instead of reactive autoscaling | https://tech.dream11.in/blog/2021-04-02_To-Scale-In-Or-Scale-Out--Here-s-How-We-Scale-at-Dream11-f88ef5e71cbc |
+| Zepto | Monolith decomposed into EKS microservices with purpose-built data stores; DynamoDB for eventually consistent high-scale workloads | https://aws.amazon.com/blogs/database/how-zepto-scales-to-millions-of-orders-per-day-using-amazon-dynamodb/ |
+| BrowserStack | Secrets/key management on HashiCorp Vault with DynamoDB backend, short-lived auth tokens, SOC 2-driven 90-day key rotation | https://www.browserstack.com/blog/key-management-vault-browserstack/ |
+| Postman | Platform as product: Terraform base layer, standard Helm chart, Argo CD GitOps, Crossplane for cloud resources, abstraction for progressive delivery | https://blog.postman.com/engineering/scaling-with-confidence-postmans-journey-to-infrastructure-as-code-with-kubernetes-and-argocd/ |
+| Paytm | Open-source monitoring at scale: Prometheus, Thanos global querying with long-term S3 storage, Grafana, Alertmanager, cardinality limits | https://paytm.com/blog/engineering/building-an-open-source-monitoring-system-with-prometheus/ |
+| Nykaa | Unified lakehouse over 400 TB on AWS with EMR autoscaling, Lake Formation governance, Redshift/Athena; report generation from weeks to hours | https://aws.amazon.com/solutions/case-studies/nykaa |
+| Zoho | Owns and operates private infrastructure instead of hyperscalers; regional primary/secondary data-centre pairs, failover, tenant isolation | https://help.zoho.com/portal/en/kb/crm/crm-reference/product-architecture-and-reliability/articles/zoho-crm-saas-architecture-and-deployment-options |
+| Myntra | Unified data/ML platform on Databricks lakehouse, Delta Lake medallion architecture, tens of PB and billions of daily events | https://www.databricks.com/customers/myntra |
+| Pinterest | PinCompute Kubernetes-backed internal PaaS: immutable infrastructure, multi-tenant scheduling, oversubscription and bin-packing | https://medium.com/pinterest-engineering/pincompute-a-kubernetes-backed-general-purpose-compute-platform-for-pinterest-8ad408df2d6f |
+| DoorDash | Service mesh for 1,000+ microservices with platform-level load shedding and L7 metrics-aware circuit breakers | https://careersatdoordash.com/blog/inside-doordashs-service-mesh-journey-part-1-migration-at-scale/ |
+| eBay | Central platform team operationalising open source: Kubernetes operators, Helm charts, Jenkins pipelines with automated certification and quality gates | https://innovation.ebayinc.com/stories/how-ebay-leverages-kubernetes-helm-charts-and-jenkins-pipelines-to-deliver-high-quality-software/ |
+| Capital One | Singular software delivery pipeline built with InnerSource, compliance validation built into the pipeline | https://www.capitalone.com/tech/open-source/innersource-singular-software-delivery-pipeline/ |
+| Salesforce | Hyperforce immutable infrastructure via Terraform and Spinnaker; no manual changes after deployment, whole units replaced | https://engineering.salesforce.com/how-salesforce-uses-immutable-infrastructure-in-hyperforce/ |
+| Snap | Monolith to multi-cloud microservices on Kubernetes across AWS/GCP, Envoy service mesh, single service-configuration control panel | https://eng.snap.com/monolith-to-multicloud-microservices-snap-service-mesh |
+| DigitalOcean | Managed Kubernetes guidance: separate staging cluster, GitOps, manual approval for production, app backup/DR separate from control plane | https://www.digitalocean.com/blog/how-isvs-startups-scale-digitalocean-kubernetes-best-practices |
+| Confluent | 30,000+ Kafka clusters: proactive monitoring, multi-zone replication, self-healing, auto-rebalancing, failure-injection testing, multi-region DR | https://www.confluent.io/blog/why-confluent-largest-kafka-service-in-the-world/ |
+| Adobe | Ethos central platform running over 90% of Adobe container compute on Kubernetes, standardised for scale, security and operations | https://www.cncf.io/blog/2022/11/17/better-together-a-kubernetes-and-wasm-case-study/ |
+| MongoDB | Atlas isolation: dedicated clusters in own VPC to reduce blast radius, strong auth, RBAC and least privilege as ship gates | https://www.mongodb.com/company/blog/engineering/carrying-complexity-delivering-agility |
+| Fastly | Edge resilience: distributed decision-making, autonomous nodes, infrastructure diversity, own TLS/DNS/config to avoid single points of failure | https://www.fastly.com/blog/fastlys-edge-network-building-for-availability |
+| GOV.UK / GDS | SREs embedded in Platform Engineering: scalability/resilience, observability, graceful degradation via static mirrors, Terraform modules, CI/CD automation | https://docs.publishing.service.gov.uk/manual/raising-issues-with-reliability-engineering.html |
+
+Coverage honesty: 53 named companies above plus Tier 1 aggregate research
 (DORA 2025 alone surveyed ~5,000 professionals across thousands of
 organisations). That is the evidence base; no claim is made that 200
 individual company papers were read.

@@ -1,7 +1,7 @@
 {
   "name": "platform-devops-skills",
-  "description": "Platform engineering and DevOps agent skills: golden paths, CI/CD, IaC, Kubernetes, SRE, incident response, DevSecOps, FinOps and AWS, distilled from DORA, CNCF, Google SRE and named-company practice.",
-  "version": "0.1.0",
+  "description": "Platform engineering and DevOps agent skills: golden paths, CI/CD, GitOps, IaC, Kubernetes, SRE, incident response, DevSecOps, secrets/identity, backup/DR, databases, networking/DNS, feature flags, chaos, policy as code, DORA metrics, FinOps and AWS, distilled from DORA, CNCF, Google SRE and named-company practice.",
+  "version": "0.2.0",
   "author": {
     "name": "Radheshyam Patil",
     "url": "https://github.com/theradheshyampatil"

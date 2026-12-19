@@ -49,6 +49,27 @@ does not claim 200 company papers were read individually.
 - OpenTelemetry. https://opentelemetry.io/docs/
 - Backstage (Spotify, CNCF). https://backstage.io/
 
+- OpenGitOps Principles: declarative, versioned and immutable, pulled
+  automatically, continuously reconciled. https://opengitops.dev/blog/1.0-announcement/
+- Argo CD documentation: declarative GitOps CD, Git as source of truth,
+  continuous comparison of live vs desired state.
+  https://argo-cd.readthedocs.io/en/release-3.3/
+- SPIFFE/SPIRE: workload identity via attestation issuing short-lived
+  SVIDs, replacing placed secrets with attested identity.
+  https://spiffe.io/docs/latest/spire-about/spire-concepts/
+- NIST SP 800-207, Zero Trust Architecture: no implicit trust by network
+  location, per-session least-privilege access.
+  https://csrc.nist.gov/pubs/sp/800/207/final
+- OpenFeature Specification: vendor-agnostic feature-flag API so providers
+  swap without code changes. https://openfeature.dev/specification/
+- Open Policy Agent: policy decision decoupled from enforcement, policy as
+  code for admission, CI/CD and APIs. https://www.openpolicyagent.org/docs
+- Kyverno: Kubernetes-native policy engine, YAML policies, audit/enforce.
+  https://kyverno.io/docs/
+- Principles of Chaos Engineering: steady-state hypothesis, real-world
+  events, production experiments, automation, minimised blast radius.
+  https://principlesofchaos.org/
+
 ## Structural reference
 
 - mattpocock/skills - repo layout, category folders, user- vs model-invoked
